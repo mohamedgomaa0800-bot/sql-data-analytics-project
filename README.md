@@ -10,6 +10,21 @@ The analysis is built on top of the Gold Layer (Star Schema) from the Data Wareh
 
 > This project is based on the SQL Data Analytics course by Data With Baraa.
 
+## 🏛️ Data Architecture
+![Data Architecture](docs/01_data_architecture.png)
+
+## 🔄 Data Flow
+![Data Flow](docs/02_data_flow.png)
+
+## ⭐ Data Model
+![Data Model](docs/03_data_model.png)
+
+## 🔍 EDA - Exploratory Data Analysis
+![EDA](docs/04_EDA.png)
+
+## 📈 Advanced Analysis
+![Advanced Analysis](docs/05_Advanced_Analysis.png)
+
 ## 🎯 Business Questions
 This project answers key business questions like:
 - What are the overall sales trends over time?
